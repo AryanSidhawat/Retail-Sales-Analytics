@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# SQLite database (rebuilt by scripts/04_create_database.py)
+data/processed/*.db
+
+# Power BI backup and temporary files
+*_backup.pbix
+*.pbix.bak
+.pbi/
+
+# Office temporary files
+~$*
+*.tmp

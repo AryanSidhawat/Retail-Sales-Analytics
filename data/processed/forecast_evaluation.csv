@@ -1,0 +1,9 @@
+Metric,Method,MAE,RMSE
+Revenue,Moving average (3 months),107097.11,130131.94
+Revenue,Seasonal naive (same month last year),38490.75,46512.23
+Revenue,Seasonal naive x growth,20889.67,27469.3
+Revenue,"Moving average, 1 month ahead (uses real data)",82017.7,95309.12
+Units,Moving average (3 months),109.9,137.1
+Units,Seasonal naive (same month last year),36.5,40.13
+Units,Seasonal naive x growth,18.19,21.69
+Units,"Moving average, 1 month ahead (uses real data)",77.11,98.74
